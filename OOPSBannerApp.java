@@ -1,4 +1,4 @@
-public class OOPS_Banner_App {
+public class OOPSBannerApp {
     public static void main(String[] args) {
 
         // Line 1
